@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": "13a2",
+      "name": "iPhone 14",
+      "description": "Apple smartphone",
+      "price": 999.99
+    },
+    {
+      "name": "iPhone 16",
+      "description": "Apple smartphone",
+      "price": 1999.99,
+      "id": "44b7"
+    },
+    {
+      "id": "05f7",
+      "name": "Werr",
+      "description": "Dwa",
+      "price": 222
+    },
+    {
+      "id": "7448",
+      "name": "21312",
+      "description": "12311",
+      "price": 11.333
+    }
+  ]
+}
